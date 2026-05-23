@@ -10,7 +10,7 @@
 3. 一键全部平仓！
 4. 支持交易快捷键（右键可以自定义交易快捷键）可自定义手数
 5. 显示该品种实时价格和用户实时盈亏
-6. 暂时先支持XAUUSD,US30,USTEC,US500（需要支持其他的品种您联系我，VX: jEseeP1nkman）
+6. 暂时先支持XAUUSDm,US30m,USTECm,US500m,USOILm,XAGUSDm,BTCUSDm,ETHUSDm（需要支持其他的品种您联系我，VX: jEseeP1nkman）
 ![](/img/Ilovetrade/Ilovetrade4.png)
 7. 显示交易日志
 ![](/img/Ilovetrade/Ilovetrade1.png)
@@ -19,3 +19,4 @@
 9. 开机自动启动选项
 10. 显示交易概览
 ![](/img/Ilovetrade/Ilovetrade3.png)
+11. 添加特朗普语言包
